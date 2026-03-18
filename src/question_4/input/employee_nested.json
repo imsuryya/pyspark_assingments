@@ -1,0 +1,4 @@
+{"id":"0001","employeeDetails":{"firstName":"James","lastName":"Bond"},"contacts":[{"contactType":"email","contactValue":"james@company.com"},{"contactType":"phone","contactValue":"9999999999"}],"projects":[{"projectName":"Apollo","tasks":["design","build"]},{"projectName":"Zeus","tasks":["review"]}]}
+{"id":"0002","employeeDetails":{"firstName":"Maria","lastName":"Hill"},"contacts":[{"contactType":"email","contactValue":"maria@company.com"}],"projects":null}
+{"id":"0003","employeeDetails":{"firstName":"Michel","lastName":"West"},"contacts":null,"projects":[{"projectName":"Hermes","tasks":["plan","deploy"]}]}
+{"id":"0004","employeeDetails":{"firstName":"Jen","lastName":"Kim"},"contacts":[],"projects":[]}
